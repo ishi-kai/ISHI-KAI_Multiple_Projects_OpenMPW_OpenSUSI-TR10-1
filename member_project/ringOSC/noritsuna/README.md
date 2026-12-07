@@ -3,7 +3,7 @@
 ただし、回路としては、6個（偶数個）だけ載せて、最後の一つは受講者のインバータ回路をパッド経由で繋げることで、完成する回路となっています。  
 インバータ回路の利用法の一つを学ぶための回路となっています。  
 
-- ![回路図](/images/vco_cir.png)
-- ![回路図](/images/vco_inverter_cir.png)
-- ![回路図](/images/vco_tb.png)
-- ![レイアウト](/images/vco_layout.png)
+- ![回路図](./images/vco_cir.png)
+- ![回路図](./images/vco_inverter_cir.png)
+- ![回路図](./images/vco_tb.png)
+- ![レイアウト](./images/vco_layout.png)
